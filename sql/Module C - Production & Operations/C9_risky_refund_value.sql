@@ -70,6 +70,6 @@ rolling_refund as (
 --from rolling_refund
 --order by supplier_name, refund_month;
 
---select *
---from supplier_refund
---order by refund_rank, supplier_name;
+select *
+from supplier_refund
+order by refund_rank, supplier_name;
