@@ -150,7 +150,7 @@ The SQL files in `sql/` remain the **single source of truth**. The notebook `sql
 ### Product & Operations
 - Top 10 products generate €160.03K in revenue (€2.55K gross margin, 47.8% avg margin), led in revenue by 'Raw Honey 500g' (€20.41K; €314.26 margin at 56.51%) and 'Clean Code' (€20.32K; €210.59 margin at 38.09%), while 'Bluetooth Speaker' (€14.58K revenue) delivers the highest margin at €358.71 (60.16%).
   
-- ...
+- Across all 10 categories (2 277 returns out of 6 928 items sold; 32.87% overall return rate), return rates stay between 30.76% (Electronics) and 34.51% (Beauty & Personal Care), with 'changed_mind' ranking as the #1 return reason in half of all categories, followed by 'not_as_described' (Clothing, Sports & Outdoors) and 'wrong_item_sent' (Books, Food & Beverages).
   
 - ...
 ---
