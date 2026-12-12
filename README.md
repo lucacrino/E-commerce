@@ -152,7 +152,9 @@ The SQL files in `sql/` remain the **single source of truth**. The notebook `sql
   
 - Across all 10 categories (2 277 returns out of 6 928 items sold; 32.87% overall return rate), return rates stay between 30.76% (Electronics) and 34.51% (Beauty & Personal Care), with 'changed_mind' ranking as the #1 return reason in half of all categories, followed by 'not_as_described' (Clothing, Sports & Outdoors) and 'wrong_item_sent' (Books, Food & Beverages).
   
-- ...
+- Shipping tiers show no operational differentiation: average delivery times stay around 8 days and average shipping costs hold flat at €6.81–€7.12, meaning premium tiers offer neither faster fulfillment nor lower return rates ('next_day' at 32.97%, 41.42% for 'click_and_collect') than 'standard' (8.61 days; €6.81; 36.08% returns).
+
+- 
 ---
 
 <a id="repository-structure"></a>
