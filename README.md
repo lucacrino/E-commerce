@@ -154,7 +154,7 @@ The SQL files in `sql/` remain the **single source of truth**. The notebook `sql
   
 - Shipping tiers show no operational differentiation: average delivery times stay around 8 days and average shipping costs hold flat at €6.81–€7.12, meaning premium tiers offer neither faster fulfillment nor lower return rates ('next_day' at 32.97%, 41.42% for 'click_and_collect') than 'standard' (8.61 days; €6.81; 36.08% returns).
 
-- 
+- Supplier efficiency varies widely across all 80 suppliers, ranging from 'NovaTech Distributors' (1.07% refund rate; €99.76 refunded on €9.35K) and 'GourmetSelectEU' (4.82%) up to 'KitchenPro Suppliers' (23.92%) and 'PolandDirect 2' (27.27%; €13.77K refunded on €50.48K).
 ---
 
 <a id="repository-structure"></a>
