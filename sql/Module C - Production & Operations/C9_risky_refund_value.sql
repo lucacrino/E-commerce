@@ -47,9 +47,9 @@ order by 1,2
 
 --These two queries target different types of analysis, for this reason they are splitted:
 
-select *
-from rolling_refund
+--select *
+--from rolling_refund
 
 
-select *
-from supplier_refund
+--select *
+--from supplier_refund
