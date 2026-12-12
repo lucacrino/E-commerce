@@ -141,7 +141,7 @@ The SQL files in `sql/` remain the **single source of truth**. The notebook `sql
 - Monthly revenue averages €218.5K, peaking in August (€249.1K) before dropping 38% to a November low (€155.0K), while the 3-month rolling average falls 31% from its June peak (€240.4K) to December (€164.8K).
 
 ### Customer Behaviour & Retention
-- ...
+- Top 3 customers per country (€206.9K combined across 8 markets) account for ~15.5%–15.8% of national revenue in Sweden and the Netherlands (peaking at 6.1% for a single buyer), compared to just 4.9%–5.8% in larger markets like Italy, Germany and France.
 
 ### Product & Operations
 - ...
