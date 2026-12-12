@@ -136,7 +136,8 @@ The SQL files in `sql/` remain the **single source of truth**. The notebook `sql
 ## 💡 Key Findings
 
 ### Revenue & Sales Performance
-- ...
+- 'Beauty & Personal Care' , 'Home & Kitchen' , 'Electronics' are the Top 3 categories generating €1.2mln (34%) gross revenue.
+- 
 
 ### Customer Behaviour & Retention
 - ...
