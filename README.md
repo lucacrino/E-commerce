@@ -148,7 +148,7 @@ The SQL files in `sql/` remain the **single source of truth**. The notebook `sql
 - Across delivered orders (€2.55M total across 4 668 customers), repeat buyers with 3+ orders drive 93.75% of revenue (€2.39M; 4 370 buyers), while 2-order buyers contribute 4.61% (€117.79K; 218 buyers) and one-time buyers account for just 1.64% (€41.77K; 80 buyers).
 
 ### Product & Operations
-- ...
+- Top 10 products generate €160.03K in revenue (€2.55K gross margin, 47.8% avg margin), led in revenue by 'Raw Honey 500g' (€20.41K; €314.26 margin at 56.51%) and 'Clean Code' (€20.32K; €210.59 margin at 38.09%), while 'Bluetooth Speaker' (€14.58K revenue) delivers the highest margin at €358.71 (60.16%).
 ---
 
 <a id="repository-structure"></a>
