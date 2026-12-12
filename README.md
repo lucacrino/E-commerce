@@ -138,7 +138,7 @@ The SQL files in `sql/` remain the **single source of truth**. The notebook `sql
 ### Revenue & Sales Performance
 - 'Beauty & Personal Care' , 'Home & Kitchen' and 'Electronics' are the top 3 categories, generating €1.21M (34%) in combined revenue.
 - Full-price sales dominate (€2.50M / 2 808 orders, 69.9% of revenue) while basket size remains flat (~1.61–1.64 items) across 0%–20% discounts and edges up only at 25%   (1.69 items), showing no strong lift in items per order from heavier discounting.
-- 
+- Monthly revenue averages €218.5K, peaking in August (€249.1K) before dropping 38% to a November low (€155.0K), while the 3-month rolling average falls 31% from its June peak (€240.4K) to December (€164.8K).
 
 ### Customer Behaviour & Retention
 - ...
