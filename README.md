@@ -145,8 +145,7 @@ The SQL files in `sql/` remain the **single source of truth**. The notebook `sql
 ### Customer Behaviour & Retention
 - Top 3 customers per country (€206.9K combined across 8 markets) account for ~15.5%–15.8% of national revenue in Sweden and the Netherlands (peaking at 6.1% for a single buyer), compared to just 4.9%–5.8% in larger markets like Italy, Germany and France.
   
-- Repeat buyers with 3+ delivered orders drive 93.75% of revenue (€2.39M of €2.55M total across 4 668 customers; 4 370 buyers), while 2-order buyers contribute 4.61% (€117.79K; 218 buyers) and one-time buyers account for just 1.64% (€41.77K; 80 buyers).
-
+- Across delivered orders (€2.55M total across 4 668 customers), repeat buyers with 3+ orders drive 93.75% of revenue (€2.39M; 4 370 buyers), while 2-order buyers contribute 4.61% (€117.79K; 218 buyers) and one-time buyers account for just 1.64% (€41.77K; 80 buyers).
 
 ### Product & Operations
 - ...
