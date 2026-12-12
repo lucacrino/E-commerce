@@ -136,7 +136,8 @@ The SQL files in `sql/` remain the **single source of truth**. The notebook `sql
 ## 💡 Key Findings
 
 ### Revenue & Sales Performance
-- 'Beauty & Personal Care' , 'Home & Kitchen' , 'Electronics' are the Top 3 categories generating €1.2mln (34%) gross revenue.
+- 'Beauty & Personal Care' , 'Home & Kitchen' and 'Electronics' are the top 3 categories, generating €1.21M (34%) in combined revenue.
+- Full-price sales dominate (€2.50M / 2,808 orders, 69.9% of revenue) while basket size remains flat (~1.61–1.64 items) across 0%–20% discounts and edges up only at 25%   (1.69 items), showing no strong lift in items per order from heavier discounting.
 - 
 
 ### Customer Behaviour & Retention
