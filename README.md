@@ -5,7 +5,7 @@
 ![Rows](https://img.shields.io/badge/21264-Rows-7C3AED?style=flat)
 ![Python](https://img.shields.io/badge/Python-Jupyter-3776AB?style=flat&logo=python&logoColor=white)
 
-End-to-end SQL portfolio project on a European e-commerce dataset
+End-to-end SQL portfolio project on a European e-commerce dataset.
 
 ---
 
